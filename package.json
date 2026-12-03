@@ -1,0 +1,17 @@
+{
+  "name": "shrapnelx-platform",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Shrapnelx community and messaging platform",
+  "workspaces": [
+    "apps/server",
+    "apps/desktop"
+  ],
+  "scripts": {
+    "dev:server": "npm --workspace apps/server run dev",
+    "dev:desktop": "npm --workspace apps/desktop run dev",
+    "build": "npm --workspace apps/desktop run build",
+    "start:server": "npm --workspace apps/server start",
+    "build:web": "npm --workspace apps/desktop run build"
+  }
+}
